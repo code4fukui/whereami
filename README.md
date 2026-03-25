@@ -1,23 +1,21 @@
 # whereami
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A simple web app to get the user's location and share it as a link.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Demo
-The demo is available at [https://codeforfukui.github.io/whereami/](https://codeforfukui.github.io/whereami/).
+**Live demo**: https://code4fukui.github.io/whereami/
 
-## Features
-- Automatically retrieves the user's location using the browser's geolocation API
-- Provides a shareable link to the user's location on Google Maps
-- Fallbacks to a default location (Sabae station) if the user's location cannot be retrieved
+## Technology Stack
 
-## Requirements
-None. The app runs in the browser and does not require any additional software or libraries.
 
-## Usage
-1. Open the [demo page](https://codeforfukui.github.io/whereami/) in your web browser.
-2. The app will automatically try to get your location and provide a shareable link.
-3. If the location cannot be retrieved, you will be asked to confirm using a default location.
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/whereami/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
